@@ -138,7 +138,7 @@ abstract class DrawerActivity : AppCompatActivity() {
         val options = arrayOf("Follow the phone", "Light", "Dark")
 
         AlertDialog.Builder(this)
-            .setTitle("Dark mode")
+            .setTitle("Appearance")
             .setSingleChoiceItems(options, ThemeSetting.saved(this)) { dialog, which ->
                 Timber.d("Dark mode set to ${options[which]}")
                 ThemeSetting.save(this, which)
